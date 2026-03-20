@@ -1,0 +1,132 @@
+[
+  {
+    "id": "intro",
+    "type": "TEMPLATE_A",
+    "category": "Jubiläumsfeier",
+    "title": "100 Jahre TCL",
+    "isHero": true,
+    "visualAssets": {
+      "image": "/images/hero_logo.jpg"
+    }
+  },
+  {
+    "id": "day-1-info",
+    "type": "TEMPLATE_A",
+    "category": "Tag 1 | Freitag, 17.07.2026",
+    "title": "Eröffnung & Jugendabend",
+    "date": "17.07.2026",
+    "time": "ab 18:00 Uhr",
+    "location": "Clubgelände",
+    "speaker": "Vorstand & Orga-Team",
+    "description": "Ein entspannter Auftakt mit Fokus auf unsere Jugend und Nostalgie-Preisen.",
+    "visualAssets": {
+      "image": "/images/map.png"
+    }
+  },
+  {
+    "id": "day-1-agenda",
+    "type": "TEMPLATE_B",
+    "date": "Freitag, 17.07.2026",
+    "title": "Programm am Freitag",
+    "events": [
+      { "time": "18:00", "title": "Offizielle Eröffnung", "location": "Clubgelände" },
+      { "time": "18:30", "title": "Abend für die Jugend", "location": "Clubgelände" },
+      { "time": "19:00", "title": "Nostalgie-Verkauf (Preise wie vor 100 Jahren)", "location": "Bierschänke" },
+      { "time": "20:00", "title": "Party On!", "location": "DJ & Party Truck" },
+      { "time": "23:00", "title": "Ende des ersten Tages", "location": "Lärmschutzruhe" }
+    ]
+  },
+  {
+    "id": "day-1-detail",
+    "type": "TEMPLATE_C",
+    "isParty": true,
+    "category": "Jugendlich & jung geblieben",
+    "title": "Party On!",
+    "date": "17.07.2026",
+    "time": "18:00 - 23:00 Uhr",
+    "location": "TCL Anlage",
+    "speaker": "ca. 100 Gäste erwartet",
+    "description": "Wir organisieren Essen und Trinken selbst – zu Preisen wie vor 100 Jahren! Der Musik-Truck und DJ sorgen für Stimmung, wobei die Beschallung rücksichtsvoll vom Wohngebiet weggerichtet wird.",
+    "visualAssets": {
+      "image": "/images/party-truck3.webp"
+    }
+  },
+  {
+    "id": "day-2-info",
+    "type": "TEMPLATE_A",
+    "category": "Tag 2 | Samstag, 18.07.2026",
+    "title": "Großer Jubiläumstag",
+    "date": "18.07.2026",
+    "time": "Ganztägig",
+    "location": "Clubgelände",
+    "description": "Der Höhepunkt unserer Feierlichkeiten mit Sport, Politik und Live-Musik.",
+    "visualAssets": {
+      "image": "/images/platz.jpg"
+    }
+  },
+  {
+    "id": "day-2-agenda",
+    "type": "TEMPLATE_B",
+    "date": "Samstag, 18.07.2026",
+    "title": "Programm am Haupttag",
+    "events": [
+      { "time": "tagsüber", "title": "Mixed-Turnier (Orga: Michi Arndt)", "location": "Alle Plätze" },
+      { "time": "15:00", "title": "Kaffee & Kuchen, Food Trucks, Bar, Jubiläums-Fotobox", "location": "Gastronomie" },
+      { "time": "17:00", "title": "Offizieller Festakt (OB, Landrat, BTV)", "location": "Festzelt" },
+      { "time": "18:00", "title": "Große Tombola", "location": "Festzelt" },
+      { "time": "19:00", "title": "TCL Live-Band auf dem Musik-Truck", "location": "Musik-Truck" },
+      { "time": "21:00", "title": "Party mit DJ", "location": "Bis 01:00 Uhr" }
+    ]
+  },
+  {
+    "id": "day-2-detail",
+    "type": "TEMPLATE_C",
+    "isParty": true,
+    "category": "Festakt",
+    "title": "100 Jahre TCL",
+    "date": "18.07.2026",
+    "time": "ab 21:00 Uhr",
+    "location": "Clubgelände",
+    "speaker": "Oberbürgermeister, Landrat & BTV",
+    "description": "Der offizielle Festakt zum 100-jährigen Bestehen. Mit Grußworten der Politik und des Bayerischen Tennis-Verbandes. Im Anschluss große Tombola und Bayerische Gstanzl.",
+    "visualAssets": {
+      "image": "/images/party-truck.webp"
+    }
+  },
+  {
+    "id": "day-3-info",
+    "type": "TEMPLATE_A",
+    "category": "Tag 3 | Sonntag, 19.07.2026",
+    "title": "Bayerischer Ausklang",
+    "date": "19.07.2026",
+    "time": "ab 10:00 Uhr",
+    "location": "Festzelt",
+    "visualAssets": {
+      "image": "/images/schafkopf.png"
+    }
+  },
+  {
+    "id": "day-3-agenda",
+    "type": "TEMPLATE_B",
+    "date": "Sonntag, 19.07.2026",
+    "title": "Programm am Sonntag",
+    "events": [
+      { "time": "10:00", "title": "Jugendblaskapelle & Weißwurst-Frühschoppen", "location": "Festzelt" },
+      { "time": "10:30", "title": "Kirchlicher Segen (Diakon Mariä Himmelfahrt)", "location": "Festzelt" },
+      { "time": "12:00", "title": "Schafkopf-Turnier", "location": "Open End" }
+    ]
+  },
+  {
+    "id": "outlook",
+    "type": "TEMPLATE_B",
+    "date": "Ausblick & Vorbereitung",
+    "title": "Wir brauchen eure Hilfe!",
+    "events": [
+      { "time": "Kuchen", "title": "Kaffee und Kuchen (backen und verkaufen)", "location": "Marion" },
+      { "time": "Gewinne", "title": "Tombola (Spenden sammeln & Preise organisieren)", "location": "Christine" },
+      { "time": "Helfer", "title": "Bier / Ausschank am Festwochenende", "location": "Rotationsprinzip" },
+      { "time": "Aufbau", "title": "Aufbau der Festzelte & Party-Truck", "location": "Clubgelände" },
+      { "time": "Ideen?", "title": "Weitere Ideen? Immer her damit!", "location": "Jutta, Ben, ..." }
+    ]
+  }
+]

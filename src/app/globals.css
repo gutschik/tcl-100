@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+@theme {
+  --color-tcl-orange: #d7561e;
+  --color-tcl-green: #124000;
+  --color-tcl-white: #ffffff;
+  --color-tcl-black: #000000;
+  --color-tcl-gray: #f9f9f9;
+
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-display: "Montserrat", "Space Grotesk", sans-serif;
+  
+  --animate-fade-in: fade-in 0.5s ease-out;
+  --animate-slide-up: slide-up 0.5s ease-out;
+}
+
+@layer base {
+  body {
+    @apply bg-tcl-white text-tcl-black font-sans antialiased overflow-hidden;
+  }
+}
+
+@keyframes fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slide-up {
+  from { transform: translateY(20px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+/* Custom styles for slides */
+.slide-container {
+  @apply h-screen w-screen flex flex-col relative overflow-hidden;
+}
+
+.tcl-logo-fixed {
+  @apply fixed top-10 left-10 z-50 w-24 md:w-32 hover:scale-105 transition-transform;
+}
+
+.tcl-btn {
+  @apply px-8 py-4 bg-tcl-orange text-white font-display font-bold text-lg rounded-full 
+         hover:bg-tcl-green transition-all duration-300 shadow-lg hover:shadow-xl active:scale-95;
+}
+
+.tcl-bg-split {
+  background: linear-gradient(135deg, #ffffff 50%, #f9f9f9 50%);
+}
